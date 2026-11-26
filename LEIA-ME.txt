@@ -1,0 +1,16 @@
+NALA BEAUTY CLINIC — PUBLICAÇÃO NO CLOUDFLARE PAGES
+
+Este pacote contém o site estático pronto para publicação.
+
+PUBLICAR PELO PAINEL (UPLOAD DIRETO):
+1. Acesse https://dash.cloudflare.com/ e entre na sua conta.
+2. Abra Workers & Pages > Create application > Pages > Upload assets (Direct Upload).
+3. Crie um nome para o projeto.
+4. Envie o conteúdo deste ZIP ou extraia o ZIP e envie a pasta que contém o index.html.
+5. Conclua o deploy.
+
+IMPORTANTE:
+- O arquivo inicial está na raiz e se chama index.html.
+- Fontes, Three.js e Google Maps dependem de serviços externos e de conexão com a internet.
+- A foto principal está incorporada no próprio HTML (base64), portanto não precisa de arquivo separado.
+- Confira telefone, Instagram, endereço e textos antes de divulgar o endereço público.
